@@ -1,0 +1,9 @@
+[submodule "ORB-SLAM3"]
+	path = ORB-SLAM3
+	url = https://github.com/UZ-SLAMLab/ORB_SLAM3.git
+[submodule "Pangolin"]
+	path = Pangolin
+	url = https://gitee.com/mirrors/Pangolin.git
+[submodule "ldlidar_ros2"]
+	path = src/ldlidar_ros2
+	url = https://github.com/ldrobotSensorTeam/ldlidar_ros2.git

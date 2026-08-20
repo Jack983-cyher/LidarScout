@@ -1,0 +1,33 @@
+# ROS2 colcon build artifacts
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.eggs/
+
+# ORB-SLAM3 & Pangolin build outputs
+ORB-SLAM3/build/
+ORB-SLAM3/Thirdparty/DBoW2/build/
+ORB-SLAM3/Thirdparty/g2o/build/
+ORB-SLAM3/Thirdparty/Sophus/build/
+Pangolin/build/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+/tmp/
